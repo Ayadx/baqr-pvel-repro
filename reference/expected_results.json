@@ -21,6 +21,20 @@
       "good_boxes": 197,
       "tp": 3312
     },
+    "el_hnm": {
+      "fn": 430,
+      "fp_defect": 999,
+      "good_alarms": 7,
+      "good_boxes": 9,
+      "tp": 3120
+    },
+    "el_hnm_baqr": {
+      "fn": 384,
+      "fp_defect": 920,
+      "good_alarms": 12,
+      "good_boxes": 16,
+      "tp": 3166
+    },
     "entropy_baqr": {
       "fn": 262,
       "fp_defect": 1372,
@@ -28,15 +42,49 @@
       "good_boxes": 99,
       "tp": 3288
     },
+    "generic_hnm": {
+      "fn": 427,
+      "fp_defect": 828,
+      "good_alarms": 9,
+      "good_boxes": 9,
+      "tp": 3123
+    },
     "plain_baqr": {
       "fn": 250,
       "fp_defect": 1622,
       "good_alarms": 103,
       "good_boxes": 144,
       "tp": 3300
+    },
+    "reduced_el_hnm": {
+      "fn": 384,
+      "fp_defect": 1089,
+      "good_alarms": 10,
+      "good_boxes": 13,
+      "tp": 3166
     }
   },
   "pairs": {
+    "baseline_vs_generic_hnm": {
+      "annotated_objects": {
+        "both": 3049,
+        "comparator_only": 74,
+        "neither": 203,
+        "reference_only": 224
+      },
+      "cracks": {
+        "both": 167,
+        "comparator_only": 8,
+        "neither": 43,
+        "reference_only": 61
+      },
+      "good_images": {
+        "both": 9,
+        "comparator_only": 0,
+        "neither": 218,
+        "reference_only": 273
+      }
+    },
     "clean_control_vs_plain_baqr": {
       "annotated_objects": {
         "both": 3272,
@@ -55,6 +103,66 @@
         "comparator_only": 10,
         "neither": 360,
         "reference_only": 37
+      }
+    },
+    "el_hnm_vs_el_hnm_baqr": {
+      "annotated_objects": {
+        "both": 3060,
+        "comparator_only": 106,
+        "neither": 324,
+        "reference_only": 60
+      },
+      "cracks": {
+        "both": 145,
+        "comparator_only": 14,
+        "neither": 88,
+        "reference_only": 32
+      },
+      "good_images": {
+        "both": 6,
+        "comparator_only": 6,
+        "neither": 487,
+        "reference_only": 1
+      }
+    },
+    "generic_hnm_vs_el_hnm": {
+      "annotated_objects": {
+        "both": 3056,
+        "comparator_only": 64,
+        "neither": 363,
+        "reference_only": 67
+      },
+      "cracks": {
+        "both": 160,
+        "comparator_only": 17,
+        "neither": 87,
+        "reference_only": 15
+      },
+      "good_images": {
+        "both": 5,
+        "comparator_only": 2,
+        "neither": 489,
+        "reference_only": 4
+      }
+    },
+    "generic_hnm_vs_reduced_el_hnm": {
+      "annotated_objects": {
+        "both": 3083,
+        "comparator_only": 83,
+        "neither": 344,
+        "reference_only": 40
+      },
+      "cracks": {
+        "both": 170,
+        "comparator_only": 11,
+        "neither": 93,
+        "reference_only": 5
+      },
+      "good_images": {
+        "both": 8,
+        "comparator_only": 2,
+        "neither": 489,
+        "reference_only": 1
       }
     },
     "plain_baqr_vs_bce_top50": {

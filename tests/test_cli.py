@@ -3,7 +3,15 @@ import gzip
 import json
 from pathlib import Path
 
-from baqr_repro.cli import run
+from baqr_repro.cli import DEFAULT_PAIRS, run
+from baqr_repro.evaluation import MODELS, THRESHOLDS
+
+
+def test_constants_cover_nine_models_and_threshold_060():
+    assert len(MODELS) == 9
+    assert 'reduced_el_hnm' in MODELS
+    assert 0.60 in THRESHOLDS
+    assert len(DEFAULT_PAIRS) == 6
 
 def _save(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)

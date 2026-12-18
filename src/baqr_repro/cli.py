@@ -9,6 +9,15 @@ from .evaluation import (CLASSES, MODELS, THRESHOLDS, cluster_recall_bootstrap,
                          read_predictions, sha256, summarize_model,
                          validate_manifest, validate_rows, write_csv)
 
+DEFAULT_PAIRS = (
+    ('clean_control', 'plain_baqr'),
+    ('plain_baqr', 'bce_top50'),
+    ('baseline', 'generic_hnm'),
+    ('generic_hnm', 'el_hnm'),
+    ('generic_hnm', 'reduced_el_hnm'),
+    ('el_hnm', 'el_hnm_baqr'),
+)
+
 
 def verify_hashes(expected_file, data_root):
     expected = json.loads(Path(expected_file).read_text(encoding='utf8'))
@@ -97,7 +106,7 @@ def run(data_root, out, *, models=MODELS, strict=True, bootstrap=True,
                 'fn': s['fn'], 'recall': s['recall'],
                 'good_alarms': s['good_alarms'], 'good_alarm_rate': s['good_alarm_rate'],
             })
-    for ref, comp in (('clean_control', 'plain_baqr'), ('plain_baqr', 'bce_top50')):
+    for ref, comp in DEFAULT_PAIRS:
         if ref not in details or comp not in details:
             continue
         a_stats, a_good = details[ref]

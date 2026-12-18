@@ -26,8 +26,11 @@ CLASSES = (
     'fragment', 'scratch', 'horizontal_dislocation', 'vertical_dislocation',
     'printing_error', 'short_circuit',
 )
-MODELS = ('baseline', 'clean_control', 'plain_baqr', 'entropy_baqr', 'bce_top50')
-THRESHOLDS = (0.25, 0.35, 0.50, 0.65, 0.75)
+MODELS = (
+    'baseline', 'clean_control', 'plain_baqr', 'entropy_baqr', 'bce_top50',
+    'generic_hnm', 'el_hnm', 'el_hnm_baqr', 'reduced_el_hnm',
+)
+THRESHOLDS = (0.25, 0.35, 0.50, 0.60, 0.65, 0.75)
 
 
 def sha256(path):
