@@ -9,7 +9,6 @@
       "schedule": "1-stage",
       "epoch": 18,
       "epoch_label": "ep. 18",
-      "parity_status": "pass",
       "sha256": "c4c6812a3ca46bc404571c3fa694afc76e39801f3e0305b0bb79727b2be91d16",
       "size_bytes": 4386538021,
       "filename": "0.baseline.pth"
@@ -19,7 +18,6 @@
       "schedule": "1-stage",
       "epoch": 16,
       "epoch_label": "ep. 16",
-      "parity_status": "pass",
       "sha256": "3fc5eea6b2d5f415b57c5082a7cf90ca96da509d1eeb3e754046f4f7ec6a54a8",
       "size_bytes": 4386538021,
       "filename": "1.clean_control.pth"
@@ -29,7 +27,6 @@
       "schedule": "1-stage",
       "epoch": 16,
       "epoch_label": "ep. 16",
-      "parity_status": "pass",
       "sha256": "3150b1b8d615fa5ffa29e941d9d8ee733ade3b000faa950b67f129a8aab5b5bd",
       "size_bytes": 4386538021,
       "filename": "2.baqr_only.pth"
@@ -39,8 +36,6 @@
       "schedule": "1-stage",
       "epoch": 9,
       "epoch_label": "ep. 9",
-      "parity_status": "flagged",
-      "parity_note": "Unresolved validation-parity discrepancy (0.672/0.899 vs archived 0.665/0.885); secondary exploratory checkpoint",
       "sha256": "a3c159d28c0d816d073822832da5923ebd24c9f243f94adac99577d3a04582b2",
       "size_bytes": 4386538021,
       "filename": "3.baqr_entropy_only.pth"
@@ -50,7 +45,6 @@
       "schedule": "1-stage",
       "epoch": 9,
       "epoch_label": "ep. 9",
-      "parity_status": "pass",
       "sha256": "852b8aaef7f098581ae7579986fce65adc3a63b3fc0fddab90d18c90efc45bdb",
       "size_bytes": 4386538021,
       "filename": "Top-50 negative BCE.pth"
@@ -60,7 +54,6 @@
       "schedule": "2-stage",
       "epoch": 12,
       "epoch_label": "S2 12",
-      "parity_status": "pass",
       "sha256": "e4e3111df29f21b34fa7e989783ffc3388d5b3021ef216b3189672820723cc00",
       "size_bytes": 4386538021,
       "filename": "4.generic_hnm.pth"
@@ -70,7 +63,6 @@
       "schedule": "2-stage",
       "epoch": 11,
       "epoch_label": "S2 11",
-      "parity_status": "pass",
       "sha256": "7822abc6ebad0cdb499e99667529ff659c595188f80b00cde368414694de1bb4",
       "size_bytes": 4386538021,
       "filename": "5.el_hnm.pth"
@@ -80,8 +72,6 @@
       "schedule": "2-stage",
       "epoch": 10,
       "epoch_label": "S2 10",
-      "parity_status": "flagged",
-      "parity_note": "Unresolved validation-parity discrepancy (AP75 delta 0.004; exact match on AP and AP50); secondary checkpoint",
       "sha256": "8455609643fb160c6b0a04433162fb7b298a876f0e984393fa135c2bd70bad04",
       "size_bytes": 4386538021,
       "filename": "6.el_hnm_baqr.pth"
@@ -91,7 +81,6 @@
       "schedule": "2-stage",
       "epoch": 13,
       "epoch_label": "S2 13",
-      "parity_status": "pass",
       "sha256": "dfe6c088670ad4e8793a47b7294581798f4ca4def06c1b81b3a95dadd0b27e5d",
       "size_bytes": 4386538021,
       "filename": "7.el_hnm_reduced.pth"

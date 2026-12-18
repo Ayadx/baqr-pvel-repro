@@ -46,7 +46,6 @@ def synthetic_release(tmp_path):
             'schedule': '2-stage' if idx >= 5 else '1-stage',
             'epoch': idx + 1,
             'epoch_label': f'S2 {idx + 1}' if idx >= 5 else f'ep. {idx + 1}',
-            'parity_status': 'flagged' if name in {'entropy_baqr', 'el_hnm_baqr'} else 'pass',
             'sha256': hashlib.sha256(data).hexdigest(),
             'size_bytes': len(data),
         }

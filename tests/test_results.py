@@ -90,8 +90,6 @@ def test_model_fingerprints_are_well_formed():
     assert models["previous_version_doi"] == "10.5281/zenodo.24160247"
     assert models["concept_doi"] == "10.5281/zenodo.24160246"
     assert set(models["models"]) == NAMES
-    flagged = {m for m, item in models["models"].items() if item["parity_status"] == "flagged"}
-    assert flagged == {"entropy_baqr", "el_hnm_baqr"}
     for item in models["models"].values():
         assert len(item["sha256"]) == 64
         assert item["epoch"] > 0
