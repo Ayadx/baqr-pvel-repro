@@ -85,9 +85,9 @@ def test_crack_counts_and_precommitted_contrasts():
 
 def test_model_fingerprints_are_well_formed():
     models = read_json("checkpoints.json")
-    assert models["version"] == "2.0.0"
-    assert models["doi"] == "10.5281/zenodo.25399019"
-    assert models["previous_version_doi"] == "10.5281/zenodo.24160247"
+    assert models["version"] == "2.0.1"
+    assert models["doi"] == "10.5281/zenodo.25401298"
+    assert models["previous_version_doi"] == "10.5281/zenodo.25399019"
     assert models["concept_doi"] == "10.5281/zenodo.24160246"
     assert set(models["models"]) == NAMES
     for item in models["models"].values():

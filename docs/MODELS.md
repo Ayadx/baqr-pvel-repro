@@ -1,10 +1,10 @@
-# Model checkpoints (v2.0.0 — all 9 models)
+# Model checkpoints (v2.0.1 — all 9 models)
 
 Nine 5-scale ViT-L Co-DETR/Co-DINO checkpoints (`4,386,538,021` bytes each) accompany the manuscript *False-alarm suppression and defect-sensitivity trade-offs in electroluminescence inspection of crystalline-silicon photovoltaic cells* (*Solar Energy Materials and Solar Cells*).
 
-- **Zenodo v2.0.0 DOI:** [10.5281/zenodo.25399019](https://doi.org/10.5281/zenodo.25399019)
+- **Zenodo v2.0.1 DOI:** [10.5281/zenodo.25401298](https://doi.org/10.5281/zenodo.25401298)
 - **Zenodo Concept DOI (cite all versions):** [10.5281/zenodo.24160246](https://doi.org/10.5281/zenodo.24160246)
-- **Previous v1 release DOI:** [10.5281/zenodo.24160247](https://doi.org/10.5281/zenodo.24160247)
+- **Previous release DOIs:** v2.0.0 ([10.5281/zenodo.25399019](https://doi.org/10.5281/zenodo.25399019)), v1 ([10.5281/zenodo.24160247](https://doi.org/10.5281/zenodo.24160247))
 
 | Model ID | Group | Schedule | Zenodo filename | Selected epoch | Expected SHA-256 |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Check a single checkpoint:
 python scripts/verify_checkpoint_files.py --model generic_hnm --file /path/to/4.generic_hnm.pth
 ```
 
-Inspect Zenodo v2.0.0 record metadata (`12` files = 9 `.pth` + `model_manifest.json`, `SHA256_BY_MODEL.tsv`, `README.md`):
+Inspect Zenodo v2.0.1 record metadata (`12` files = 9 `.pth` + `model_manifest.json`, `SHA256_BY_MODEL.tsv`, `README.md`):
 
 ```bash
 python scripts/verify_zenodo_record.py

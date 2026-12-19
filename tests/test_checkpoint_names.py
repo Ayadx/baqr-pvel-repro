@@ -32,9 +32,9 @@ def synthetic_release(tmp_path):
         'reduced_el_hnm': b'BAQR test reduced EL-HNM',
     }
     reference = {
-        'version': '2.0.0',
-        'doi': '10.5281/zenodo.25399019',
-        'previous_version_doi': '10.5281/zenodo.24160247',
+        'version': '2.0.1',
+        'doi': '10.5281/zenodo.25401298',
+        'previous_version_doi': '10.5281/zenodo.25399019',
         'concept_doi': '10.5281/zenodo.24160246',
         'models': {},
     }
@@ -70,8 +70,8 @@ def test_generator_produces_exact_local_file_names(tmp_path):
     output = tmp_path / 'output'
     manifest = gen.generate(rp, tmp_path, output)
     assert len(manifest['models']) == 9
-    assert manifest['version'] == '2.0.0'
-    assert manifest['doi'] == '10.5281/zenodo.25399019'
+    assert manifest['version'] == '2.0.1'
+    assert manifest['doi'] == '10.5281/zenodo.25401298'
     assert manifest['resource_type'] == 'Model'
     assert manifest['resource_type'].lower() != 'figure'
     for model, item in manifest['models'].items():
@@ -83,7 +83,7 @@ def test_generator_produces_exact_local_file_names(tmp_path):
     readme = (output / 'README.md').read_text(encoding='utf-8')
     assert 'renamed weights 2.pth' in readme
     assert 'renamed weights 8.pth' in readme
-    assert '10.5281/zenodo.25399019' in readme
+    assert '10.5281/zenodo.25401298' in readme
 
 
 def test_unknown_weight_rejected(tmp_path):

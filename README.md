@@ -4,9 +4,9 @@ Code, auxiliary losses, reference tables, and verification tools accompanying th
 
 The repository provides the BAQR and top-50 negative-query BCE losses, offline fixed-operating-point evaluation and paired-contrast tools across all **9** Co-DINO models, and SHA-256 verification scripts for the archived model weights on Zenodo:
 
-- **Zenodo v2.0.0 DOI (all 9 checkpoints):** [10.5281/zenodo.25399019](https://doi.org/10.5281/zenodo.25399019)
+- **Zenodo v2.0.1 DOI (all 9 checkpoints):** [10.5281/zenodo.25401298](https://doi.org/10.5281/zenodo.25401298)
 - **Zenodo Concept DOI (cite all versions):** [10.5281/zenodo.24160246](https://doi.org/10.5281/zenodo.24160246)
-- **Previous v1 release DOI:** [10.5281/zenodo.24160247](https://doi.org/10.5281/zenodo.24160247)
+- **Previous release DOIs:** v2.0.0 ([10.5281/zenodo.25399019](https://doi.org/10.5281/zenodo.25399019)), v1 ([10.5281/zenodo.24160247](https://doi.org/10.5281/zenodo.24160247))
 
 ## Experimental design
 
@@ -121,7 +121,7 @@ Verify local or downloaded checkpoint weights by SHA-256:
 python scripts/verify_checkpoint_files.py --directory /path/to/checkpoints
 ```
 
-Verify the published Zenodo v2.0.0 metadata (`12` files = 9 `.pth` + 3 companion files, `resource_type != figure`):
+Verify the published Zenodo v2.0.1 metadata (`12` files = 9 `.pth` + 3 companion files, `resource_type != figure`):
 
 ```bash
 python scripts/verify_zenodo_record.py

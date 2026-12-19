@@ -7,8 +7,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-DEFAULT_DOI = "10.5281/zenodo.25399019"
-DEFAULT_RECORD_ID = "25399019"
+DEFAULT_DOI = "10.5281/zenodo.25401298"
+DEFAULT_RECORD_ID = "25401298"
 DEFAULT_EXPECTED_FILES = 12
 
 
@@ -42,14 +42,14 @@ def main():
     p.add_argument("--record-id", default=DEFAULT_RECORD_ID)
     p.add_argument("--doi", default=DEFAULT_DOI)
     p.add_argument("--expected-files", type=int, default=DEFAULT_EXPECTED_FILES,
-                   help="Expected file count in the v2.0.0 release (9 .pth + 3 companion files = 12; 0 disables check)")
+                   help="Expected file count in the v2.0.1 release (9 .pth + 3 companion files = 12; 0 disables check)")
     p.add_argument("--record-json", type=Path, help="Offline metadata JSON, if Zenodo is inaccessible")
     args = p.parse_args()
     if args.record_json:
         record = json.loads(args.record_json.read_text(encoding="utf-8"))
     else:
         url = "https://zenodo.org/api/records/" + args.record_id
-        req = Request(url, headers={"User-Agent": "BAQR-repro/2.0.0 (metadata check)"})
+        req = Request(url, headers={"User-Agent": "BAQR-repro/2.0.1 (metadata check)"})
         try:
             with urlopen(req, timeout=20) as response:
                 record = json.load(response)

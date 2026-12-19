@@ -47,7 +47,7 @@ def generate(reference_path: Path, checkpoint_dir: Path | None, output_dir: Path
         matched = match_folder(checkpoint_dir, reference)
     output_dir = Path(output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
-    version = str(reference.get('version', '2.0.0'))
+    version = str(reference.get('version', '2.0.1'))
     doi = reference['doi']
     previous_doi = reference.get('previous_version_doi')
     concept_doi = reference.get('concept_doi')
@@ -112,7 +112,7 @@ def generate(reference_path: Path, checkpoint_dir: Path | None, output_dir: Path
     if concept_doi:
         doi_lines.append(f'**Concept DOI (cite all versions):** `{concept_doi}`')
     if previous_doi:
-        doi_lines.append(f'**Previous v1 release DOI:** `{previous_doi}`')
+        doi_lines.append(f'**Previous release DOI:** `{previous_doi}`')
     doi_block = '  \n'.join(doi_lines)
 
     readme = f"""# BAQR: Trained Co-DINO Checkpoints for Photovoltaic Electroluminescence Inspection
@@ -142,8 +142,8 @@ Evaluated on the frozen held-out PVEL-AD cohorts (`2,000` defective cells with `
 
 ## Changelog (v{version})
 
-- Expanded the checkpoint archive from the initial v1 release (`{previous_doi or 'previous release'}`) to include all four Experiment 2 two-stage HNM checkpoints (`4.generic_hnm.pth`, `5.el_hnm.pth`, `6.el_hnm_baqr.pth`, `7.el_hnm_reduced.pth`), bringing the archive to all {len(manifest['models'])} manuscript models (`12` total files including companion metadata).
-- Updated manuscript metadata and companion SHA-256 verification manifests.
+- Complete {len(manifest['models'])}-model checkpoint archive (`12` total files including companion metadata) covering the defect-only anchor, all four Experiment 1 matched-loss models, and all four Experiment 2 two-stage HNM models (`4.generic_hnm.pth`, `5.el_hnm.pth`, `6.el_hnm_baqr.pth`, `7.el_hnm_reduced.pth`).
+- Synchronized companion metadata (`model_manifest.json`, `README.md`, `SHA256_BY_MODEL.tsv`) with the final *{TARGET_JOURNAL}* manuscript (supersedes `{previous_doi or 'previous release'}`).
 
 ## Verify file integrity
 

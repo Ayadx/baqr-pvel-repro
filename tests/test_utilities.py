@@ -25,11 +25,11 @@ def test_checkpoint_sha_works_on_synthetic_blob(tmp_path):
 
 def test_zenodo_file_metadata_shapes_and_defaults():
     mod = module("zenodo", "scripts/verify_zenodo_record.py")
-    assert mod.DEFAULT_RECORD_ID == "25399019"
-    assert mod.DEFAULT_DOI == "10.5281/zenodo.25399019"
+    assert mod.DEFAULT_RECORD_ID == "25401298"
+    assert mod.DEFAULT_DOI == "10.5281/zenodo.25401298"
     assert mod.DEFAULT_EXPECTED_FILES == 12
-    assert mod.record_doi({"doi": "10.5281/zenodo.25399019"}) == "10.5281/zenodo.25399019"
-    assert mod.record_doi({"pids": {"doi": {"identifier": "10.5281/zenodo.25399019"}}}) == "10.5281/zenodo.25399019"
+    assert mod.record_doi({"doi": "10.5281/zenodo.25401298"}) == "10.5281/zenodo.25401298"
+    assert mod.record_doi({"pids": {"doi": {"identifier": "10.5281/zenodo.25401298"}}}) == "10.5281/zenodo.25401298"
     assert mod.record_resource_type({"metadata": {"resource_type": {"id": "model"}}}) == "model"
     assert mod.record_resource_type({"metadata": {"resource_type": {"type": "figure"}}}) == "figure"
     item = {"key": "model.pth", "size": 100}
@@ -41,7 +41,7 @@ def test_zenodo_verifier_rejects_figure_resource_type(tmp_path, monkeypatch):
     mod = module("zenodo", "scripts/verify_zenodo_record.py")
     rec_path = tmp_path / "bad_record.json"
     rec_path.write_text(json.dumps({
-        "doi": "10.5281/zenodo.25399019",
+        "doi": "10.5281/zenodo.25401298",
         "metadata": {"title": "Test", "resource_type": {"type": "figure"}},
         "files": [{"key": f"f{i}", "size": 1} for i in range(12)],
     }), encoding="utf-8")
@@ -55,8 +55,8 @@ def test_zenodo_verifier_accepts_model_record_with_12_files(tmp_path, monkeypatc
     mod = module("zenodo", "scripts/verify_zenodo_record.py")
     rec_path = tmp_path / "good_record.json"
     rec_path.write_text(json.dumps({
-        "doi": "10.5281/zenodo.25399019",
-        "metadata": {"title": "BAQR v2.0.0", "resource_type": {"id": "model"}},
+        "doi": "10.5281/zenodo.25401298",
+        "metadata": {"title": "BAQR v2.0.1", "resource_type": {"id": "model"}},
         "files": [{"key": f"f{i}", "size": 1} for i in range(12)],
     }), encoding="utf-8")
     monkeypatch.setattr(sys, "argv", ["verify_zenodo_record.py", "--record-json", str(rec_path)])

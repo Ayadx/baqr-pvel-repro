@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "doi": "10.5281/zenodo.25399019",
-  "previous_version_doi": "10.5281/zenodo.24160247",
+  "version": "2.0.1",
+  "doi": "10.5281/zenodo.25401298",
+  "previous_version_doi": "10.5281/zenodo.25399019",
   "concept_doi": "10.5281/zenodo.24160246",
   "models": {
     "baseline": {
